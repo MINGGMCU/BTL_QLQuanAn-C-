@@ -1,0 +1,10 @@
+Nếu muốn test đầy đủ chức năng thì đăng nhập bằng tk Admin tên dn: admin mk: admin
+Admin có quyền quản lý tài khoản quản lý món quản lý hóa đơn thống kê.
+Tài khoản không phải admin chỉ thao tác được quản lý hóa đơn và bàn
+
+Muốn thêm hóa đơn mới bấm nút Làm lại để tự động sinh ra mã HD 
+Muốn in hóa đơn thì chọn 1 hóa đơn bên form hóa đơn rồi bấm Xem chi tiết -> Form Chi Tiết hóa đơn -> bấm In
+
+File SQL khá dài nên có thể dùng file QuanLyQuanAn.bak để sao lưu lại cho nhanh
+->Hướng dẫn đây nhé:
+https://funix.edu.vn/chia-se-kien-thuc/sao-luu-co-so-du-lieu-sql-bang-ssms/
